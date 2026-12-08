@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "workspaces": [
+    "editors-core",
     "core",
     "app",
     "worker"
